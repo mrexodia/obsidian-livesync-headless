@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "paths": {
+      "@lib/*": ["lib/src/*"]
+    }
+  },
+  "include": ["src/**/*", "lib/src/**/*"],
+  "exclude": ["node_modules", "dist", "lib/src/apps", "lib/src/dev", "lib/src/worker"]
+}

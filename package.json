@@ -1,0 +1,49 @@
+{
+  "name": "livesync-headless",
+  "version": "0.1.0",
+  "description": "Headless CLI for Self-hosted LiveSync - sync Obsidian vaults via CouchDB or S3 from the command line",
+  "type": "module",
+  "bin": {
+    "livesync": "./dist/cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node dist/cli.mjs",
+    "start": "node dist/cli.mjs"
+  },
+  "keywords": ["obsidian", "livesync", "sync", "couchdb", "s3", "headless", "cli"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "chalk": "^5.4.1",
+    "ora": "^8.2.0",
+    "@inquirer/prompts": "^7.3.2",
+    "pouchdb-core": "^9.0.0",
+    "pouchdb-adapter-http": "^9.0.0",
+    "pouchdb-replication": "^9.0.0",
+    "pouchdb-find": "^9.0.0",
+    "pouchdb-mapreduce": "^9.0.0",
+    "pouchdb-merge": "^9.0.0",
+    "pouchdb-utils": "^9.0.0",
+    "pouchdb-errors": "^9.0.0",
+    "transform-pouch": "^2.0.0",
+    "octagonal-wheels": "^0.1.45",
+    "diff-match-patch": "^1.0.5",
+    "fflate": "^0.8.2",
+    "xxhash-wasm-102": "npm:xxhash-wasm@^1.0.2",
+    "minimatch": "^10.0.1",
+    "@aws-sdk/client-s3": "^3.744.0",
+    "@smithy/md5-js": "^4.0.0",
+    "@smithy/middleware-apply-body-checksum": "^4.0.0",
+    "@smithy/types": "^4.0.0",
+    "@smithy/util-retry": "^4.0.0",
+    "@smithy/fetch-http-handler": "^5.0.0",
+    "chokidar": "^4.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "esbuild": "^0.25.0",
+    "@types/node": "^22.12.0",
+    "@types/diff-match-patch": "^1.0.36"
+  }
+}
